@@ -1,0 +1,25 @@
+# === Angular ===
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# === Spring Boot ===
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# === OS/System files ===
+.DS_Store
+Thumbs.db
+
+# === Log files ===
+*.log
+
+# === IDE/Editor folders ===
+*.iml
+.idea/
+.vscode/
+
+# Spring Boot config
+**/application.properties
